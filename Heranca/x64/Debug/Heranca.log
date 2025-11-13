@@ -1,0 +1,3 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(538,5): warning MSB8028: O diretório intermediário (x64\Debug\) contém arquivos compartilhados de outro projeto (Ex1H.vcxproj). Isso pode levar a um comportamento incorreto de limpeza e recompilação.
+  Ex5.cpp
+  Heranca.vcxproj -> C:\Users\sarah.mota\source\repos\Heranca\x64\Debug\Herança.exe

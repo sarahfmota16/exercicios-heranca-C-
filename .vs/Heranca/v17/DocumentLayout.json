@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|solutionrelative:Heranca\\Ex1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|solutionrelative:Heranca\\Ex2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|solutionrelative:Heranca\\Ex3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|solutionrelative:Heranca\\Ex4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{2D5E1767-4E24-4DF2-8CB1-03261A0ABA2C}|Heranca\\Heranca.vcxproj|solutionrelative:Heranca\\Ex5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ex1.cpp",
+              "DocumentMoniker": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex1.cpp",
+              "RelativeDocumentMoniker": "Heranca\\Ex1.cpp",
+              "ToolTip": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex1.cpp",
+              "RelativeToolTip": "Heranca\\Ex1.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T18:02:29.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ex2.cpp",
+              "DocumentMoniker": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex2.cpp",
+              "RelativeDocumentMoniker": "Heranca\\Ex2.cpp",
+              "ToolTip": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex2.cpp",
+              "RelativeToolTip": "Heranca\\Ex2.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T18:02:28.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ex3.cpp",
+              "DocumentMoniker": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex3.cpp",
+              "RelativeDocumentMoniker": "Heranca\\Ex3.cpp",
+              "ToolTip": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex3.cpp",
+              "RelativeToolTip": "Heranca\\Ex3.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T18:02:27.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Ex5.cpp",
+              "DocumentMoniker": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex5.cpp",
+              "RelativeDocumentMoniker": "Heranca\\Ex5.cpp",
+              "ToolTip": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex5.cpp",
+              "RelativeToolTip": "Heranca\\Ex5.cpp",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T16:10:51.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ex4.cpp",
+              "DocumentMoniker": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex4.cpp",
+              "RelativeDocumentMoniker": "Heranca\\Ex4.cpp",
+              "ToolTip": "C:\\Users\\sarah.mota\\source\\repos\\Heranca\\Heranca\\Ex4.cpp",
+              "RelativeToolTip": "Heranca\\Ex4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-13T13:19:08.788Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
